@@ -44,9 +44,8 @@ alias g=git
 alias v=nvim
 alias t=task
 alias m=make
-alias gs="git status"
 
-alias crg="rg -t cpp"
+alias crg="rg -t cpp -t py"
 alias prg="rg -t py"
 
 export FZF_DEFAULT_OPTS='--tmux center,70%,70% --layout reverse --border top'
@@ -58,3 +57,4 @@ eval "$(fzf --bash)"
 
 alias jump='function _jump(){ ssh echavemann@walkus-op-$1.tail4bf1b.ts.net; }; _jump'
 alias wssh='ssh -i ~/.ssh/walkway_ed25519'
+HISTSIZE=50000000000
