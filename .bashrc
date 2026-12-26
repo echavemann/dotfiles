@@ -44,6 +44,7 @@ alias g=git
 alias v=nvim
 alias t=task
 alias m=make
+alias gs="git status"
 
 alias crg="rg -t cpp -t py"
 alias prg="rg -t py"
