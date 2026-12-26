@@ -23,6 +23,7 @@
 
     st = status
     b = branch
+    fpa = fetch --prune --all
 
 [push]
     autoSetupRemote = true
